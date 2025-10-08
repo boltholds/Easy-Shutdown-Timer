@@ -1,0 +1,28 @@
+[project]
+name = "easy-shutdown-timer"
+version = "0.1.0"
+description = "Cross-Platform Shutdown Timer - a lightweight Python + PyQt application that lets you schedule system actions like shutdown, sleep, or hibernate."
+authors = [
+    {name = "Bolt Hold",email = "bolthold7507@gmail.com"}
+]
+license = {text = "MIT License"}
+readme = "README.md"
+requires-python = "\">=3.14,<4.0\""
+dependencies = [
+    "pyqt6 (>=6.9.1,<7.0.0)",
+    "pyqt6-tools (>=6.4.2.3.3,<7.0.0.0.0)"
+]
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.14.0,<0.15.0)",
+    "mypy (>=1.18.2,<2.0.0)",
+    "flake8 (>=7.3.0,<8.0.0)",
+    "isort (>=6.1.0,<7.0.0)",
+    "black (>=25.9.0,<26.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
